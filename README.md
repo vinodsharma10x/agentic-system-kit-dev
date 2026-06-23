@@ -17,7 +17,7 @@ Optional: pair it with a portfolio site from [build-kit](https://github.com/vino
 ## How it is organized
 
 ```
-agentic-system-kit-dev/
+ai-system-kit-dev/
 ├── CLAUDE.md             how Claude behaves here + first-session interview
 ├── .claude/skills/       starter skills (zero API keys required)
 │
