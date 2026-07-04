@@ -1,6 +1,6 @@
 ---
 name: system-setup
-description: First-session onboarding interview that fills _context/ with the user's identity, stack, current build, voice, and goals. Triggers on - set up my system, setup system, system setup, onboard me, start here, interview me, getting started.
+description: First-session onboarding interview that fills _context/ with the user's identity, stack, current build, voice, and goals. Triggers on - set up my brain system, set up my brain, setup my brain system, set up my system, setup system, system setup, onboard me, start here, interview me, getting started.
 ---
 
 # System setup
