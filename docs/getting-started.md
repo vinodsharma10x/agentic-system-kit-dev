@@ -7,8 +7,8 @@ Ten minutes, start to finish. No card, no account, no API keys.
 Clone or download this folder and drop it wherever you keep your code. Keep it private, it will hold your real goals, projects, and people.
 
 ```
-git clone https://github.com/vinodsharma10x/ai-brain-kit-dev
-cd ai-brain-kit-dev
+git clone https://github.com/vinodsharma10x/agentic-brain-kit-dev
+cd agentic-brain-kit-dev
 ```
 
 ## 2. Open it in your tool

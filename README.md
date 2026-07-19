@@ -1,4 +1,4 @@
-# AI Brain Kit
+# Agentic Brain Kit
 
 Turn Claude Code and Codex into your build partner, your AI teacher, and your career coach.
 
@@ -6,7 +6,7 @@ A folder of markdown, 13 skills, and real agents. It builds with you, teaches yo
 
 This is a system, not an app. Nothing to install, nothing to deploy. You open this folder in Claude Code or Codex and start talking. It also opens in Obsidian if you want the notes view.
 
-> The developer edition. Got it from the sales page? That is [careerleap.app/ai-brain-kit](https://careerleap.app/ai-brain-kit).
+> The developer edition. Got it from the sales page? That is [careerleap.app/agentic-brain-kit](https://careerleap.app/agentic-brain-kit).
 
 ## One folder. Five jobs. All yours.
 
@@ -25,8 +25,8 @@ This is a system, not an app. Nothing to install, nothing to deploy. You open th
 5. Done. Say **"where am I"** to meet the coach, or **"start my day"**, **"new project: cli-tool"**, **"build my resume"**.
 
 ```
-git clone https://github.com/vinodsharma10x/ai-brain-kit-dev
-cd ai-brain-kit-dev
+git clone https://github.com/vinodsharma10x/agentic-brain-kit-dev
+cd agentic-brain-kit-dev
 claude
 
 # then, in the session, say:
@@ -64,7 +64,7 @@ This system ships with a built-in path: [learn/](learn/) takes you from "never u
 ## How it is organized
 
 ```
-ai-brain-kit-dev/
+agentic-brain-kit-dev/
 ├── CLAUDE.md             how Claude behaves here + first-session interview
 ├── AGENTS.md             the same, for Codex
 ├── docs/                 getting-started + skills reference
